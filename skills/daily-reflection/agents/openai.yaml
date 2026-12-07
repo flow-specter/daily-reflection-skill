@@ -1,0 +1,4 @@
+interface:
+  display_name: "每日反思日报"
+  short_description: "对照目标复盘投入、精力和实际成果，形成有依据的趋势推演与明日调整"
+  default_prompt: "Use $daily-reflection to review my day against my goals, distinguish evidence from assumptions, and choose one practical adjustment."
